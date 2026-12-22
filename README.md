@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# REScue Paw
 
-# Run and deploy your AI Studio app
+A web app for reporting injured street animals. You take a photo, and Gemini identifies the animal and estimates how serious the injury is.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1bXWaoeN7br9FKhynzWRjWKN7VzuN5Fr8
+- Report an injured animal with a photo, location and notes
+- AI estimate of the species, severity and visible injuries
+- First-aid chat assistant for while you wait for help
+- Suggestions for nearby vets and NGOs
+- Case board for responders, and a status page for each report
 
-## Run Locally
+AI results are estimates and don't replace a vet.
 
-**Prerequisites:**  Node.js
+## Built with
 
+React, TypeScript, Vite and the Gemini API.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Run it locally
+
+You need Node.js and a Gemini API key.
+
+```bash
+git clone https://github.com/aaryankasaudhan91-dev/REScue-Paw.git
+cd REScue-Paw
+npm install
+```
+
+Create `.env.local` containing `GEMINI_API_KEY=your_key`, then run:
+
+```bash
+npm run dev
+```
