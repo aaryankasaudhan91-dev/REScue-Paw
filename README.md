@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/repo-card.png" alt="REScue Paw: Report a hurt street animal. AI estimates the injury by photo." width="100%" />
+</p>
+
 # REScue Paw
 
 A web app for reporting injured street animals. You take a photo, and Gemini identifies the animal and estimates how serious the injury is.
